@@ -15,3 +15,8 @@ bazy: PostgreSQL 18 i Sybase SQL Anywhere 12.
 ## Diagram konceptualny
 
 ![Diagram bazy danych kliniki weterynaryjnej](diagram.jpeg)
+
+## Pliki modeli
+
+- [Model konceptualny (CDM)](Weterynarz_CDM.cdm)
+- [Model fizyczny dla SQL Anywhere 12 (PDM)](Weterynarz_PDM_Postgres.pdm)
